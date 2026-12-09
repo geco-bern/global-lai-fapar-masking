@@ -181,6 +181,17 @@ load_summary_area <- function(template = NULL) {
   area
 }
 
+load_retained_area <- function(source, run_tag) {
+  # Static retained area, independent of monthly LAI availability.
+  area <- terra::rast(here::here("src", "area_0p05_validdomain_km2.nc"))[[1]]
+  excluded <- terra::rast(combined_mask_path(source, run_tag))[[1]]
+  terra::compareGeom(area, excluded, stopOnError = TRUE)
+  terra::aggregate(
+    terra::ifel(excluded == 0, area, 0),
+    fact = 5, fun = "sum", na.rm = TRUE
+  )
+}
+
 analysis_raster_path <- function(var,
                                  met,
                                  source,
