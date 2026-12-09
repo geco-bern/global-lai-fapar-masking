@@ -1080,16 +1080,16 @@ plot_map <- function(df,
     }) +
     geom_sf(
       data = coast,
-      linewidth = 0.1,
-      colour = "black",
+      linewidth = 0.08,
+      colour = "grey65",
       fill = NA,
       inherit.aes = FALSE
     ) +
     geom_sf(
       data = countries,
       fill = NA,
-      color = "black",
-      linewidth = 0.1
+      color = "grey65",
+      linewidth = 0.08
     ) +
     coord_sf(
       xlim = c(-180, 180),
@@ -1172,6 +1172,7 @@ plot_zonal_diagnostics <- function(df, ycol, ttl, ylab, y_limits = NULL) {
           group = .data$scenario
         ),
         alpha = 0.02,
+        colour = NA, # Suppress PDF hairline outlines around uncertainty bands.
         linewidth = 0,
         na.rm = TRUE,
         show.legend = FALSE
