@@ -43,5 +43,9 @@ run_r R/analysis/13_kg_trend_summary.R use_relative=false
 run_r R/analysis/13_kg_trend_summary.R use_relative=true
 run_r R/analysis/14_climate_landcover_trend_figure.R
 
+# Supplementary masking sensitivity analyses.
+run_r R/analysis/15_split_period_trend_maps.R
+run_r R/analysis/16_excluded_area_by_class.R
+
 echo
 echo "All Chapter 1 analysis scripts completed."
