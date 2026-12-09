@@ -1,5 +1,5 @@
 # ==============================================================================
-# 16_split_period_trend_maps.R — Annual-mean LAI trends before and after 2000
+# 15_split_period_trend_maps.R — Annual-mean LAI trends before and after 2000
 # ==============================================================================
 
 suppressPackageStartupMessages({

@@ -1,5 +1,5 @@
 # ==============================================================================
-# 17_excluded_area_by_class.R — Fine-grid exclusion and class-level LAI trends
+# 16_excluded_area_by_class.R — Fine-grid exclusion and class-level LAI trends
 # ==============================================================================
 
 suppressPackageStartupMessages({
